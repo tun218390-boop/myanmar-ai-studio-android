@@ -13,10 +13,14 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "17"      - name: Build Debug APK
+          java-version: "17"      - 
+                                  
+          Buil  Debug APK
+          
         run: |
           if [ ! -f ./gradlew ]; then
-            echo "Missing gradlew. Add Android project files first."
+            echo "Missing gradlew. Add
+          Android project files first."
             exit 1
           fi
           chmod +x gradlew
